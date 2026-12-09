@@ -37,9 +37,11 @@ Freelance web developer in Algeria. I build **fast online stores and web apps** 
 ### 📊 GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bahaa04&show_icons=true&hide_border=true&count_private=true&theme=transparent" alt="Bahaa's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bahaa04&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bahaa04&theme=transparent" alt="Bahaa's GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bahaa04&theme=transparent" alt="Languages by commits" />
 </p>
+
+<img src="https://streak-stats.demolab.com/?user=bahaa04&hide_border=true&background=00000000&ring=0B6B4F&fire=0B6B4F&currStreakLabel=0B6B4F" alt="Contribution streak" />
 
 ### 📫 Get in touch
 
