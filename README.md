@@ -1,0 +1,49 @@
+<a href="https://bahaa04.github.io"><img src="https://bahaa04.github.io/og-image.png" alt="Bahaa — I build online stores that deliver to all 69 wilayas" width="100%"></a>
+
+## Hi, I'm Bahaa 👋
+
+Freelance web developer in Algeria. I build **fast online stores and web apps** for shops and small businesses: cash on delivery, delivery to every wilaya, WhatsApp ordering and admin dashboards you can run yourself.
+
+🇫🇷 *Développeur web freelance en Algérie : boutiques en ligne, landing pages et applications web sur mesure.*
+
+**📬 Available for freelance work →** [bahaa04.github.io](https://bahaa04.github.io)
+
+### 🛒 Live client work
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**Electronics Cave**](https://electronics-cave.vercel.app) | Gaming & tech store: filters, wilaya/commune checkout, WhatsApp orders | React · TypeScript · Tailwind |
+| [**Scoop Nutrition**](https://scoop-nutritiondz.vercel.app) | Supplements store + admin panel with GA4 & ad-pixel tracking | React · Express · Firebase · Docker |
+| [**Lamine Parfum**](https://lamine-parfumdz.vercel.app) | Luxury perfume boutique with a sales dashboard ([code](https://github.com/bahaa04/lamine-parfum)) | React · TypeScript · Framer Motion |
+
+### 🧰 Tools I use
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1120?style=flat&logo=tailwindcss&logoColor=38BDF8)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+
+### 📊 GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bahaa04&show_icons=true&hide_border=true&count_private=true&theme=transparent" alt="Bahaa's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bahaa04&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
+</p>
+
+### 📫 Get in touch
+
+- 🌐 Portfolio: [bahaa04.github.io](https://bahaa04.github.io)
+- ✉️ Email: `[YOUR_EMAIL]`
+- 💬 WhatsApp: `[WHATSAPP_NUMBER]`
+- 💼 LinkedIn: `[LINKEDIN_URL]`
