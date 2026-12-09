@@ -37,11 +37,23 @@ Freelance web developer in Algeria. I build **fast online stores and web apps** 
 ### 📊 GitHub stats
 
 <p>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bahaa04&theme=transparent" alt="Bahaa's GitHub stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bahaa04&theme=transparent" alt="Languages by commits" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bahaa04&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bahaa04&theme=default" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bahaa04&theme=default" alt="Bahaa's GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bahaa04&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bahaa04&theme=default" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bahaa04&theme=default" alt="Languages by commits" />
+</picture>
 </p>
 
-<img src="https://streak-stats.demolab.com/?user=bahaa04&hide_border=true&background=00000000&ring=0B6B4F&fire=0B6B4F&currStreakLabel=0B6B4F" alt="Contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=bahaa04&background=0D1117&border=30363D&stroke=30363D&ring=45C294&fire=45C294&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=45C294&sideLabels=E6EDF3&dates=8B949E&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=bahaa04&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0B6B4F&fire=0B6B4F&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0B6B4F&sideLabels=1F2328&dates=57606A&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=bahaa04&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0B6B4F&fire=0B6B4F&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0B6B4F&sideLabels=1F2328&dates=57606A&hide_border=true" alt="Contribution streak" />
+</picture>
 
 ### 📫 Get in touch
 
